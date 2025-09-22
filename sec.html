@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Authentication</title>
+</head>
+
+<body>
+    <h1>My GitHub Authentication</h1>
+    <button id="githubBtn">Continue with GitHub</button>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+        import { getAuth, signInWithPopup, GithubAuthProvider } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-auth.js";
+
+        // 🔑 Your Firebase Config
+        const firebaseConfig = {
+            apiKey: "AIzaSyC__0zednDnmnrb2xe-ZQKkl5it3JsLeuI",
+            authDomain: "github-authentication-4e396.firebaseapp.com",
+            projectId: "github-authentication-4e396",
+            storageBucket: "github-authentication-4e396.appspot.com",  // ✅ fixed
+            messagingSenderId: "309243671965",
+            appId: "1:309243671965:web:bce4ea030849ce58fbab74",
+            measurementId: "G-0P7GJVM3HG"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const provider = new GithubAuthProvider(); // ✅ added provider
+
+        // GitHub Sign-in
+        const signInWithGithub = async () => {
+            try {
+                const result = await signInWithPopup(auth, provider);
+                const user = result.user;
+                console.log("✅ User info:", user);
+                alert(`Welcome ${user.displayName || user.email}`);
+            } catch (error) {
+                console.error("❌ Error signing in:", error);
+            }
+        };
+
+        // Attach event
+        document.getElementById("githubBtn").addEventListener("click", signInWithGithub);
+        window.signInWithGithub = signInWithGithub;
+    </script>
+</body>
+
+</html>

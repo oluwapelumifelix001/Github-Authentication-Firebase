@@ -1,0 +1,171 @@
+[debug] [2025-09-21T17:28:58.596Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T17:28:58.613Z] Command:       C:\Users\DELL\Desktop\files\node\node.exe C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-09-21T17:28:58.616Z] CLI Version:   14.17.0
+[debug] [2025-09-21T17:28:58.616Z] Platform:      win32
+[debug] [2025-09-21T17:28:58.617Z] Node Version:  v22.19.0
+[debug] [2025-09-21T17:28:58.619Z] Time:          Sun Sep 21 2025 10:28:58 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-21T17:28:58.620Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-21T17:28:59.215Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-21T17:28:59.216Z] > authorizing via signed-in user (oluwapelumifelix621@gmail.com)
+[debug] [2025-09-21T17:28:59.216Z] [iam] checking project github-authentication-4e396 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-09-21T17:28:59.219Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:28:59.219Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:28:59.221Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions [none]
+[debug] [2025-09-21T17:28:59.221Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions x-goog-quota-user=projects/github-authentication-4e396
+[debug] [2025-09-21T17:28:59.221Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-09-21T17:29:10.415Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"firebase.projects.get\",\"firebasehosting.sites.update\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions failed, reason: getaddrinfo ENOTFOUND cloudresourcemanager.googleapis.com
+[debug] [2025-09-21T17:29:10.417Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions
+[debug] [2025-09-21T17:29:10.420Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:29:10.421Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:29:10.422Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 [none]
+[debug] [2025-09-21T17:29:31.449Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396, {"headers":{},"method":"GET","signal":{}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: connect ETIMEDOUT 142.250.184.170:443
+[debug] [2025-09-21T17:29:31.450Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 (original: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: connect ETIMEDOUT 142.250.184.170:443)
+[debug] [2025-09-21T17:29:36.476Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-21T17:31:03.305Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T17:31:03.310Z] Command:       C:\Users\DELL\Desktop\files\node\node.exe C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\bin\firebase.js login
+[debug] [2025-09-21T17:31:03.311Z] CLI Version:   14.17.0
+[debug] [2025-09-21T17:31:03.311Z] Platform:      win32
+[debug] [2025-09-21T17:31:03.312Z] Node Version:  v22.19.0
+[debug] [2025-09-21T17:31:03.312Z] Time:          Sun Sep 21 2025 10:31:03 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-21T17:31:03.313Z] ----------------------------------------------------------------------
+[debug] 
+[info] Already logged in as oluwapelumifelix621@gmail.com
+[debug] [2025-09-21T17:31:13.957Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-21T17:31:28.942Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T17:31:28.950Z] Command:       C:\Users\DELL\Desktop\files\node\node.exe C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\bin\firebase.js login
+[debug] [2025-09-21T17:31:28.951Z] CLI Version:   14.17.0
+[debug] [2025-09-21T17:31:28.951Z] Platform:      win32
+[debug] [2025-09-21T17:31:28.952Z] Node Version:  v22.19.0
+[debug] [2025-09-21T17:31:28.952Z] Time:          Sun Sep 21 2025 10:31:28 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-21T17:31:28.953Z] ----------------------------------------------------------------------
+[debug] 
+[info] Already logged in as oluwapelumifelix621@gmail.com
+[debug] [2025-09-21T17:31:39.630Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-21T17:32:03.783Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T17:32:03.793Z] Command:       C:\Users\DELL\Desktop\files\node\node.exe C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-09-21T17:32:03.794Z] CLI Version:   14.17.0
+[debug] [2025-09-21T17:32:03.795Z] Platform:      win32
+[debug] [2025-09-21T17:32:03.795Z] Node Version:  v22.19.0
+[debug] [2025-09-21T17:32:03.796Z] Time:          Sun Sep 21 2025 10:32:03 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-21T17:32:03.797Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-21T17:32:04.362Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-21T17:32:04.363Z] > authorizing via signed-in user (oluwapelumifelix621@gmail.com)
+[debug] [2025-09-21T17:32:04.363Z] [iam] checking project github-authentication-4e396 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-09-21T17:32:04.365Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:04.366Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:04.368Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions [none]
+[debug] [2025-09-21T17:32:04.368Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions x-goog-quota-user=projects/github-authentication-4e396
+[debug] [2025-09-21T17:32:04.368Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-09-21T17:32:06.497Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"firebase.projects.get\",\"firebasehosting.sites.update\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions failed, reason: getaddrinfo ENOTFOUND cloudresourcemanager.googleapis.com
+[debug] [2025-09-21T17:32:06.499Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions
+[debug] [2025-09-21T17:32:06.502Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:06.502Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:06.504Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 [none]
+[debug] [2025-09-21T17:32:06.521Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396, {"headers":{},"method":"GET","signal":{}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com
+[debug] [2025-09-21T17:32:06.522Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 (original: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com)
+[debug] [2025-09-21T17:32:11.545Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-21T17:32:26.640Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T17:32:26.649Z] Command:       C:\Users\DELL\Desktop\files\node\node.exe C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-09-21T17:32:26.650Z] CLI Version:   14.17.0
+[debug] [2025-09-21T17:32:26.651Z] Platform:      win32
+[debug] [2025-09-21T17:32:26.651Z] Node Version:  v22.19.0
+[debug] [2025-09-21T17:32:26.652Z] Time:          Sun Sep 21 2025 10:32:26 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-21T17:32:26.653Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-21T17:32:27.208Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-21T17:32:27.208Z] > authorizing via signed-in user (oluwapelumifelix621@gmail.com)
+[debug] [2025-09-21T17:32:27.209Z] [iam] checking project github-authentication-4e396 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-09-21T17:32:27.211Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:27.211Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:27.214Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions [none]
+[debug] [2025-09-21T17:32:27.214Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions x-goog-quota-user=projects/github-authentication-4e396
+[debug] [2025-09-21T17:32:27.214Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-09-21T17:32:52.804Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"firebase.projects.get\",\"firebasehosting.sites.update\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions failed, reason: 
+[debug] [2025-09-21T17:32:52.806Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions
+[debug] [2025-09-21T17:32:52.809Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:52.810Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:32:52.812Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 [none]
+[debug] [2025-09-21T17:33:04.842Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396, {"headers":{},"method":"GET","signal":{}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com
+[debug] [2025-09-21T17:33:04.844Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 (original: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com)
+[debug] [2025-09-21T17:33:09.871Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-21T17:33:57.612Z] ----------------------------------------------------------------------
+[debug] [2025-09-21T17:33:57.618Z] Command:       C:\Users\DELL\Desktop\files\node\node.exe C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2025-09-21T17:33:57.619Z] CLI Version:   14.17.0
+[debug] [2025-09-21T17:33:57.619Z] Platform:      win32
+[debug] [2025-09-21T17:33:57.619Z] Node Version:  v22.19.0
+[debug] [2025-09-21T17:33:57.620Z] Time:          Sun Sep 21 2025 10:33:57 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-21T17:33:57.620Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-21T17:33:58.209Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-21T17:33:58.210Z] > authorizing via signed-in user (oluwapelumifelix621@gmail.com)
+[debug] [2025-09-21T17:33:58.210Z] [iam] checking project github-authentication-4e396 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-09-21T17:33:58.212Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:33:58.213Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:33:58.215Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions [none]
+[debug] [2025-09-21T17:33:58.215Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions x-goog-quota-user=projects/github-authentication-4e396
+[debug] [2025-09-21T17:33:58.215Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2025-09-21T17:34:22.383Z] *** [apiv2] error from fetch(https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions, {"headers":{},"method":"POST","body":"{\"permissions\":[\"firebase.projects.get\",\"firebasehosting.sites.update\"]}"}): FetchError: request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions failed, reason: 
+[debug] [2025-09-21T17:34:22.384Z] [iam] error while checking permissions, command may fail: Failed to make request to https://cloudresourcemanager.googleapis.com/v1/projects/github-authentication-4e396:testIamPermissions
+[debug] [2025-09-21T17:34:22.387Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:34:22.387Z] Checked if tokens are valid: true, expires at: 1758479097819
+[debug] [2025-09-21T17:34:22.388Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 [none]
+[debug] [2025-09-21T17:34:34.400Z] *** [apiv2] error from fetch(https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396, {"headers":{},"method":"GET","signal":{}}): FetchError: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com
+[debug] [2025-09-21T17:34:34.401Z] Failed to make request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 (original: request to https://firebase.googleapis.com/v1beta1/projects/github-authentication-4e396 failed, reason: getaddrinfo ENOTFOUND firebase.googleapis.com)
+[debug] [2025-09-21T17:34:39.434Z] Error: Timed out.
+    at Timeout._onTimeout (C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\utils.js:275:49)
+    at listOnTimeout (node:internal/timers:588:17)
+    at process.processTimers (node:internal/timers:523:7)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-09-22T04:58:42.182Z] ----------------------------------------------------------------------
+[debug] [2025-09-22T04:58:44.561Z] Command:       C:\Users\DELL\Desktop\files\node\node.exe C:\Users\DELL\Desktop\files\node\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-09-22T04:58:44.563Z] CLI Version:   14.17.0
+[debug] [2025-09-22T04:58:44.564Z] Platform:      win32
+[debug] [2025-09-22T04:58:44.565Z] Node Version:  v22.19.0
+[debug] [2025-09-22T04:58:44.640Z] Time:          Sun Sep 21 2025 21:58:44 GMT-0700 (Pacific Daylight Time)
+[debug] [2025-09-22T04:58:44.643Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-09-22T04:58:47.287Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-09-22T04:58:47.289Z] > authorizing via signed-in user (oluwapelumifelix621@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\DELL\Desktop\LEVEL TWO WEB (JavaScript)\Firebase\Authenthication with github
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+

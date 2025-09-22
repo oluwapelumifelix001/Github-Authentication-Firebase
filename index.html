@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f5f5f5;">
+    <!-- From Uiverse.io by alexruix -->
+    <div class="form-box text-center">
+        <form class="form text-center">
+            <span class="title">Sign up</span>
+            <span class="subtitle fs-3">Create a free account with your email.</span>
+            <div class="form-container">
+                <input type="text" class="input" placeholder="Full Name">
+                <input type="email" class="input" placeholder="Email">
+                <input type="password" class="input" placeholder="Password">
+            </div>
+            <button>Sign up</button>
+                <button onclick="signInWithGithub()" type="button">continue with Github</button>
+        </form>
+        <div class="form-section">
+            <p>Have an account? <a href="">Log in</a> </p>
+        </div>
+    </div>
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+        import { getAuth, signInWithPopup, GithubAuthProvider } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-auth.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyC__0zednDnmnrb2xe-ZQKkl5it3JsLeuI",
+            authDomain: "github-authentication-4e396.firebaseapp.com",
+            projectId: "github-authentication-4e396",
+            storageBucket: "github-authentication-4e396.firebasestorage.app",
+            messagingSenderId: "309243671965",
+            appId: "1:309243671965:web:bce4ea030849ce58fbab74",
+            measurementId: "G-0P7GJVM3HG"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const provider = new GithubAuthProvider();
+
+        const signInWithGithub = async () => {
+            alert("Sign in with Github");
+            try {
+                const result = await signInWithPopup(auth, provider);
+                const user = result.user;
+                console.log("User info:", user);
+            } catch (error) {
+                console.error("Error signing in:", error);
+            }
+        };
+        window.signInWithGithub = signInWithGithub
+
+
+
+    </script>
+</body>
+
+</html>
